@@ -1,4 +1,4 @@
-[https://blog.ticketmaster.es/wp-content/uploads/2020/04/bts-cuarentena.jpg](bts-cuarentena.jpg)
+![bts-cuarentena.jpg](https://blog.ticketmaster.es/wp-content/uploads/2020/04/bts-cuarentena.jpg)
 
 
 **BTS**
