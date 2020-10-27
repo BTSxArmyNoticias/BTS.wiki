@@ -1,5 +1,5 @@
-Welcome to the BTS wiki!
-![BTS](bts-dynamite-group-members-uhdpaper.com-4K-5.2590-wp.thumbnail)
+**BTS-Army**!
+!
 
 ![MV OF BTS](C:\Users\Fatima\Desktop\BIBLIOTECA)
 
@@ -59,7 +59,7 @@ https://www.youtube.com/watch?v=qGjAWJ2zWWI
 
 BTS (방탄소년단) 'Savage Love' (Laxed – Siren Beat) [BTS Remix] Lyric Video
 https://www.youtube.com/watch?v=qvu4nPMyl3U
-
+!
 
 ![Noticias ](36-364581_bts-desktop-wallpaper-bts-wallpaper-desktop)
 
