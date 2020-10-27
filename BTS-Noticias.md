@@ -29,23 +29,23 @@ https://www.nacionrex.com/bts-tipos-de-inteligencia-howard-gardner-teoria-t20201
 Los chicos de BTS han sido entrevistados una infinidad de ocasiones, esta vez, Suga fue el encargado de preguntarle muchas cosas a Jungkook, los integrantes de Beyond The Scene se sorprendieron con las respuestas del Golden Maknae.
 https://www.nacionrex.com/kpop/suga-entrevista-a-jungkook-mots-7-the-journey-video-20201025-0008.html
 
-**BTS APARECE EN UN JUEGO DE LA SERIE MUNDIAL DE BÉISBOL
+**BTS APARECE EN UN JUEGO DE LA SERIE MUNDIAL DE BÉISBOL**
 El día de ayer se celebró el juego 4 de la serie mundial 2020 de béisbol, los equipos Tampa Bay Rays y los Angeles Dodgers se diputaron la final, los Bangtan Boys fueron invitados especiales de este evento deportivo.
 https://www.nacionrex.com/kpop/bts-serie-mundial-de-beisbol-audiencia-juego-2020-foto-20201025-0001.html
 
-J-HOPE REVELA EL NOMBRE FALSO QUE USÓ DURANTE UN SHOW
+**J-HOPE REVELA EL NOMBRE FALSO QUE USÓ DURANTE UN SHOW**
 Un divertido error le dio a J-Hope un nombre falso mientras promocionaba la música de BTS junto a sus compañeros de grupo.
 https://www.nacionrex.com/kpop/bts-j-hope-nombre-falso-confusion-historia-debut-20201024-0012.html
 
-BTS CONSIGUE 1 BILLÓN DE REPRODUCCIONES CON BOY WITH LUV
+**BTS CONSIGUE 1 BILLÓN DE REPRODUCCIONES CON BOY WITH LUV**
 BTS alcanza una nueva marca en YouTube, su MV “Boy With Luv” alcanzó el billón de reproducciones.
 https://www.nacionrex.com/kpop/bts-boy-with-luv-record-1-billon-reproducciones-youtube-20201024-0006.html
 
-BTS ABRE SU NUEVA POP UP STORE, CONOCE CÓMO LUCE LA TIENDA
+**BTS ABRE SU NUEVA POP UP STORE, CONOCE CÓMO LUCE LA TIENDA**
 La apertura de las tiendas Map Of The Soul ya comenzó, conoce cómo luce el lugar y los artículos de BTS que puedes encontrar.
 https://www.nacionrex.com/kpop/bts-map-of-the-soul-pop-up-store-productos-fotos-tienda-20201023-0003.html
 
-BTS RECIBE EL PREMIO ASIAN GAME CHANGER 2020 Y DA EMOTIVO DISCURSO
+**BTS RECIBE EL PREMIO ASIAN GAME CHANGER 2020 Y DA EMOTIVO DISCURSO**
 Los chicos de BTS fueron premiados con un reconocimiento por la influencia positiva que han tenido en sus fans, los idols agradecieron con un mensaje especial.
 https://www.nacionrex.com/kpop/bts-discurso-asian-game-changer-2020-premio-video-20201023-0001.html
 
