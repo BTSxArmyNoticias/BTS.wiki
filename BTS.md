@@ -1,5 +1,5 @@
+[https://blog.ticketmaster.es/wp-content/uploads/2020/04/bts-cuarentena.jpg](bts-cuarentena.jpg)
 
-[https://imagenes.20minutos.es/files/article_amp/uploads/2019/07/31/1021591.jpg](1021591.jpg)
 
 **BTS**
 
