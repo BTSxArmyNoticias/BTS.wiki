@@ -1,4 +1,4 @@
-Welcome to the BTS wiki!
+
 [https://imagenes.20minutos.es/files/article_amp/uploads/2019/07/31/1021591.jpg](1021591.jpg)
 
 **BTS**
